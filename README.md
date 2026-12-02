@@ -1,1 +1,4 @@
-![Green Lantern flying fast through space](assets/green-lantern-space.gif)
+<div align="center">
+  <img src="YOUR-FILENAME.gif" alt="Green Lantern flying fast through space" width="100%" />
+</div>
+
