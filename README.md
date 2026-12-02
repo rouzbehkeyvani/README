@@ -1,1 +1,2 @@
- <img src="./hulk-walk.svg" width="100%"/>
+![Green Lantern flying fast through space](assets/green-lantern-space.gif)
+
